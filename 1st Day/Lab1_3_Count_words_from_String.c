@@ -1,7 +1,7 @@
 #include <stdio.h>
 
 int main() {
-    char str[100] = "Welcome to compiler design lab";
+    char str[100] = "Koushik Paul is a good boy";
     int i = 0;
     int words = 1;
     

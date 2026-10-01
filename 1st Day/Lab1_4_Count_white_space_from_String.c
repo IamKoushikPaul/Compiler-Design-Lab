@@ -1,7 +1,7 @@
 #include <stdio.h>
 
 int main() {
-    char str[100] = "C programming language tools";
+    char str[100] = "Koushik Paul";
     int i = 0;
     int spaces = 0;
 
