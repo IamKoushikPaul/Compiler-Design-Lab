@@ -48,7 +48,7 @@ fclose(fp);
 fclose(out);
 printf("Multi-line comments removed and saved to output.c\n");
 int a = 20;
-
+int 
 return 0;
 }
 
